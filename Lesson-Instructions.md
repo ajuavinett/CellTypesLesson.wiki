@@ -1,4 +1,4 @@
-* * * # Electrophysiological signatures of cell types in mouse & humans
+# Electrophysiological signatures of cell types in mouse & humans
 
 ## Table of contents
   #### Background
