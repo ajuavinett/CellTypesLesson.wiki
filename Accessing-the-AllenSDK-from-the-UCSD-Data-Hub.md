@@ -8,7 +8,8 @@ If you're in a course at UC San Diego (e.g., BIPN 145) you may already have a co
 
 4. Type  `> git clone http://www.github.com/ajuavinett/CellTypesLesson.git`
 to clone the lab codebase into your folder.
-* Note: You don’t need the “>“ — that’s just to indicate where the line starts.
+> Note: You don’t need the “>“ — that’s just to indicate where the line starts.
 
 5. Close the Terminal window. On the Jupyter dashboard, you should now see a folder BIPN 145. Click into it, and open “Introduction to Jupyter Notebooks” From here, you can follow the directions in the Jupyter Notebook. Au revoir!
-* Note: When you’re all done, go to the Running tab and Shutdown all of your terminal & notebook processes
+
+> Note: When you’re all done, go to the Running tab and Shutdown all of your terminal & notebook processes
