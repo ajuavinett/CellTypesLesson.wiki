@@ -1,5 +1,5 @@
 ## Information about Allen Institute Cell Types Dataset
-The dataset we'll be interacting with in this notebook was collected by the Allen Institute for Brain Science. I'd recommend watching this video so that you can see the people behind the data:
+The dataset we'll be interacting with in this notebook was collected by the [Allen Institute for Brain Science](https://alleninstitute.org/what-we-do/brain-science/). I'd recommend watching this video so that you can see the people behind the data:
 
 [![Allen Institute Video](http://img.youtube.com/vi/1GWyjxzxqII/0.jpg)](https://www.youtube.com/watch?v=1GWyjxzxqII "Allen Cell Types Database: Understanding the fundamental building blocks of the brain")
 
