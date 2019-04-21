@@ -16,7 +16,7 @@ In the first part of the lesson, you'll interact with the Allen Institute websit
 * * <a href="https://ajuavinett.github.io/CellTypesLesson/cell_types">About the Allen Institute Cell Types Dataset</a>
 * * <a href="https://ajuavinett.github.io/BIPN145/computing_basics">Computing Basics</a>
 
-2. Follow <a href="https://ajuavinett.github.io/CellTypesLesson/instructions">these instructions</a> to use the Allen's web interface to look at two different cells.
+2. Follow <a href="https://github.com/ajuavinett/CellTypesLesson/wiki/Lesson-Instructions>these instructions</a> to use the Allen's web interface to look at two different cells.
 
 3. Complete the "Introduction to Jupyter Notebooks"
 
