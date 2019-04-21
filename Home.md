@@ -1,5 +1,3 @@
-Welcome to the CellTypesLesson wiki!
-
 ## Background
 In this lab, we’ll look at open-source data from mouse and human recordings in order to compare cell types from these creatures. We’ll dive into some of the different structures of dendrites, and how these might relate to the shape of their action potentials, and ultimately their role in neural computation.
 
