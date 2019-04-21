@@ -1,0 +1,1 @@
+This lesson plan was created by Ashley Juavinett (UC San Diego) with the goal of exposing more students to coding. It is taught as a part of BIPN 145 (Neurobiology Lab) and will soon be included in a forthcoming Neural Data Science course.
